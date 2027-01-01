@@ -1,8 +1,8 @@
 # Curling Duel — RED VIPERS vs BLUE BLIZZARD (make.fun entry)
 
-![make.fun bounty](https://make.fun/badge/best-curling-game-20261228-2125.svg)
-![rank](https://make.fun/badge/best-curling-game-20261228-2125/wangyunlu888/curling-duel/rank.svg)
-![reward](https://make.fun/badge/best-curling-game-20261228-2125/wangyunlu888/curling-duel/reward.svg)
+[![make.fun · best-curling-game-20261228-2125](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/wangyunlu888/curling-duel/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/wangyunlu888/curling-duel/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
 
 A complete top-down curling game in a floodlit arena: crowd, light cones,
 original ad boards, broadcast scoreboard. You (🐍 RED VIPERS) vs the AI
